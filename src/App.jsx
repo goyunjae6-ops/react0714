@@ -1,5 +1,6 @@
 import Child from "./Child";
 import Member from "./Member.jsx";
+import List from "./List";
 import "./style.css";
 
 function Name() {
@@ -10,10 +11,12 @@ function App() {
   return (
     <>
       <Name />
-      <Child></Child>
+      <List />
+      <Child />
       <Child />
       <Member />
     </>
   );
 }
+
 export default App;
